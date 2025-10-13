@@ -5,7 +5,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication // Marks this class as a Spring Boot application entry point
-// It enables auto-configuration, component scanning, and allows Spring to start the application context
+// It enables autoconfiguration, component scanning, and allows Spring to start the application context
 public class PanaromarestaurantApplication {
 
     // The main method is the entry point for the Spring Boot application
